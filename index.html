@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HeartBridge Foundation</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f7f9fc;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#ffffff;
+    display:flex;
+    justify-content:space-around;
+    padding:12px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav a{
+    text-decoration:none;
+    color:#0f766e;
+    font-weight:600;
+    font-size:14px;
+}
+
+.hero{
+    padding:40px 20px;
+    text-align:center;
+    background:#e6fffa;
+}
+
+.hero button{
+    background:#0f766e;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+}
+
+/* SECTIONS */
+section{
+    padding:40px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:22px;
+    margin-bottom:20px;
+    color:#0f766e;
+}
+
+/* VIDEO SECTION */
+.video-container{
+    background:#ffffff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    text-align:center;
+}
+
+.video-box{
+    width:100%;
+    height:220px;
+    background:#d1fae5;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#065f46;
+    font-weight:bold;
+}
+
+/* IMAGE GRID */
+.image-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:20px;
+}
+
+.image-box{
+    height:140px;
+    background:#e6fffa;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+    color:#065f46;
+    font-weight:bold;
+}
+
+/* PROGRAMS */
+.cards{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* DONATE */
+.donate{
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.donate button{
+    background:white;
+    color:#0f766e;
+    border:none;
+    padding:12px 30px;
+    border-radius:25px;
+    font-weight:bold;
+}
+
+/* MODAL */
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    justify-content:center;
+    align-items:center;
+    z-index:2000;
+}
+
+.modal-content{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    width:90%;
+    max-width:420px;
+    text-align:center;
+}
+
+.modal-content input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.modal-content button{
+    background:#0f766e;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    margin-top:10px;
+}
+
+.close{
+    color:red;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#0f766e;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HeartBridge Foundation</h1>
+    <p>Connecting hearts, changing lives</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#impact">Impact</a>
+    <a href="#programs">Programs</a>
+    <a href="#donate">Donate</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Building Hope. Restoring Lives.</h2>
+    <p>We are dedicated to helping vulnerable children, widows, families, and communities live with dignity, care, and opportunity.</p>
+    <button onclick="openDonate()">Support Our Mission</button>
+</div>
+
+<!-- PAUSE SPACE -->
+<div style="height:30px;"></div>
+
+<!-- VIDEO + IMAGES SECTION -->
+<section id="impact">
+    <h2 class="section-title">Real Lives. Real Stories.</h2>
+
+    <div class="video-container">
+        <div class="video-box">
+            VIDEO CONTAINER<br>
+            (Motherless baby / Girls' life video here)
+        </div>
+
+        <div class="image-grid">
+            <div class="image-box">Image 1</div>
+            <div class="image-box">Image 2</div>
+            <div class="image-box">Image 3</div>
+            <div class="image-box">Image 4</div>
+        </div>
+    </div>
+</section>
+
+<section id="programs">
+    <h2 class="section-title">Our Programs</h2>
+    <div class="cards">
+        <div class="card"><h3>Education Support</h3><p>Schooling, supplies and learning access.</p></div>
+        <div class="card"><h3>Feeding Program</h3><p>Hunger relief and nutrition outreach.</p></div>
+        <div class="card"><h3>Widow & Women Care</h3><p>Empowerment and livelihood support.</p></div>
+        <div class="card"><h3>Healthcare Aid</h3><p>Medical help and community health.</p></div>
+    </div>
+</section>
+
+<div class="donate" id="donate">
+    <h2>Make a Difference Today</h2>
+    <p>Your support can change lives and build futures.</p>
+    <button onclick="openDonate()">Donate Now</button>
+</div>
+
+<footer>
+    <p>© 2026 HeartBridge Foundation | All Rights Reserved</p>
+</footer>
+
+<!-- DONATION MODAL WITH IMAGE UPLOAD + SUBMIT.IO -->
+<div class="modal" id="donateModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeDonate()">X</span>
+        <h3>Support Our Cause</h3>
+
+        <form action="https://submit.io/submit/okaforugochi19@gmail.com" method="POST" enctype="multipart/form-data">
+            <input type="email" name="email" placeholder="Your Email Address" required>
+            
+            <input type="file" name="image" accept="image/*" required>
+
+            <button type="submit">Submit Donation Proof</button>
+        </form>
+
+        <p style="font-size:12px;margin-top:10px;color:#666;">
+            Upload donation image and it will be sent directly to our email.
+        </p>
+    </div>
+</div>
+
+<script>
+function openDonate(){
+    document.getElementById("donateModal").style.display="flex";
+}
+
+function closeDonate(){
+    document.getElementById("donateModal").style.display="none";
+}
+</script>
+
+</body>
+</html>
